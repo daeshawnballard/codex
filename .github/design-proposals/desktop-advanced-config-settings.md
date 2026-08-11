@@ -3,7 +3,7 @@
 | | |
 | --- | --- |
 | Status | Proposal only; this change does not alter the shipped app |
-| Tracks | This proposal and a future private Desktop implementation |
+| Tracks | [#38013](https://github.com/openai/codex/issues/38013) |
 | Surface | Codex Desktop → Settings → Configuration |
 | Scope | Supported user `config.toml` settings without an existing app control |
 
